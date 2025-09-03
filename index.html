@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Metadados básicos e links de fontes/estilos -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <!-- Fonte Inter do Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&display=swap" rel="stylesheet">
+    <!-- CSS principal da página de login -->
+    <link rel="stylesheet" href="./styles/login.css">
+    <!-- Otimização de carregamento de fontes -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+</head>
+<body>
+    <!-- Área principal do conteúdo -->
+    <main>
+        <section>
+            <!-- Container do formulário de login -->
+            <div class="form container">
+                <!-- Logo da Ingram centralizada -->
+                <img src="./assets/Frame 25.jpg" alt="Logo Ingram">
+                <form>
+                    <!-- Campo de e-mail -->
+                    <label for="email">E-mail</label>
+                    <input type="email" id="email" name="email" required>
+                    <!-- Campo de senha -->
+                    <label for="password">Senha</label>
+                    <input type="password" id="password" name="password" required>
+                    <!-- Botão de login centralizado -->
+                    <button type="submit">Entrar</button>
+                    <!-- Mensagem e opção de cadastro -->
+                    <div class="signup-message">
+                        Não possui conta?
+                            <a href="formulario.html" class="signup-link">Fazer cadastro</a>
+                    </div>
+                    <!-- Mensagem centralizada acima das logos -->
+                    <div class="login-social-message">Entre com</div>
+                    <!-- Logos de login social (Google e Facebook) -->
+                    <div class="login-logos">
+                        <a href="https://accounts.google.com/signin" target="_blank" rel="noopener noreferrer">
+                            <img src="./assets/devicon_google.jpg" alt="Logo Google">
+                        </a>
+                        <a href="https://www.facebook.com/login" target="_blank" rel="noopener noreferrer">
+                            <img src="./assets/ic_baseline-facebook.jpg" alt="Logo Facebook">
+                        </a>
+                    </div>
+                </form>
+                <!-- Linha separadora visual -->
+                <div class='form-separator'></div>
+            </div>
+            <!-- Container da imagem lateral -->
+            <div class="image-container">
+                <img src="./assets/Rectangle 4.jpg" alt="Imagem de login">
+            </div>
+        </section>
+    </main>
+</body>
+</html>
